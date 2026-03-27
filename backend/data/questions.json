@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "question": "What is Python?",
+    "options": ["Language", "Animal", "Car", "Game"],
+    "answer": "Language"
+  },
+  {
+    "id": 2,
+    "question": "What is HTML?",
+    "options": [
+      "Markup Language",
+      "Programming Language",
+      "Database",
+      "OS"
+    ],
+    "answer": "Markup Language"
+  }
+]
